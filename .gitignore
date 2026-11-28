@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+.venv_old/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Datasets
+data/
+*.dat
+*.zip
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
