@@ -6,7 +6,7 @@ import pandas as pd
 import plt
 
 from reconstruct_k import reconstruct_k
-from rmse_on_test import rmse_on_test
+from compute_rmse import compute_rmse
 from split_by_user import split_by_user
 
 path = "data/film_ratings.dat"
@@ -100,7 +100,7 @@ results = []
 #trovo il k che riduce al minimo l'rmse
 for k in k_list:
     Rhat = reconstruct_k(U, s, Vt, user_means, k)
-    rmse = rmse_on_test(Rhat, test)
+    rmse = compute_rmse(Rhat, test)
     results.append([k, rmse])
 result_df = pd.DataFrame(results, columns=["k", "rmse"])
 plt.figure(figsize=(8,5))
