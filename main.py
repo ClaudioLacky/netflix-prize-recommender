@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-import plt
+import matplotlib.pyplot as plt
 
 from reconstruct_k import reconstruct_k
 from compute_rmse import compute_rmse
